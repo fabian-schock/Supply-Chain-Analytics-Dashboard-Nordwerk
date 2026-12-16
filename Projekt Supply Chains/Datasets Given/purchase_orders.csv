@@ -1,0 +1,521 @@
+﻿order_id,supplier_id,order_date,buyer_team,order_status
+PO00001,S005,2026-07-20,Einkauf B,Abgeschlossen
+PO00002,S003,2026-01-09,Einkauf A,Abgeschlossen
+PO00003,S011,2025-08-13,Einkauf A,Abgeschlossen
+PO00004,S012,2025-09-27,Einkauf B,Abgeschlossen
+PO00005,S010,2026-03-09,Produktion,Abgeschlossen
+PO00006,S002,2025-12-15,Einkauf A,Abgeschlossen
+PO00007,S006,2025-06-06,Produktion,Abgeschlossen
+PO00008,S003,2026-06-30,Produktion,Abgeschlossen
+PO00009,S004,2025-09-11,Produktion,Abgeschlossen
+PO00010,S009,2025-08-08,Produktion,Abgeschlossen
+PO00011,S003,2026-03-09,Einkauf A,Abgeschlossen
+PO00012,S007,2025-08-07,Produktion,Abgeschlossen
+PO00013,S011,2026-07-24,Einkauf B,Abgeschlossen
+PO00014,S003,2026-06-28,Produktion,Abgeschlossen
+PO00015,S008,2025-11-04,Einkauf A,Abgeschlossen
+PO00016,S005,2025-05-18,Produktion,Abgeschlossen
+PO00017,S011,2025-05-14,Einkauf A,Abgeschlossen
+PO00018,S010,2026-01-14,Einkauf B,Abgeschlossen
+PO00019,S011,2025-09-13,Produktion,Abgeschlossen
+PO00020,S005,2025-09-12,Produktion,Abgeschlossen
+PO00021,S007,2026-06-06,Einkauf B,Abgeschlossen
+PO00022,S012,2025-05-08,Einkauf A,Abgeschlossen
+PO00023,S005,2025-11-08,Produktion,Abgeschlossen
+PO00024,S006,2026-09-27,Produktion,Abgeschlossen
+PO00025,S007,2025-04-20,Produktion,Abgeschlossen
+PO00026,S003,2026-04-13,Einkauf A,Abgeschlossen
+PO00027,S005,2025-09-02,Einkauf A,Abgeschlossen
+PO00028,S003,2025-05-22,Produktion,Abgeschlossen
+PO00029,S010,2025-01-21,Einkauf A,Abgeschlossen
+PO00030,S007,2025-01-30,Einkauf A,Abgeschlossen
+PO00031,S012,2025-01-20,Einkauf B,Abgeschlossen
+PO00032,S001,2025-07-24,Einkauf B,Abgeschlossen
+PO00033,S006,2025-09-20,Produktion,Abgeschlossen
+PO00034,S011,2025-11-05,Einkauf B,Abgeschlossen
+PO00035,S008,2026-07-06,Einkauf A,Abgeschlossen
+PO00036,S003,2025-11-29,Einkauf A,Abgeschlossen
+PO00037,S012,2025-09-04,Einkauf A,Abgeschlossen
+PO00038,S004,2025-09-15,Produktion,Abgeschlossen
+PO00039,S009,2025-02-25,Einkauf A,Abgeschlossen
+PO00040,S003,2025-06-05,Einkauf B,Abgeschlossen
+PO00041,S009,2025-06-27,Produktion,Abgeschlossen
+PO00042,S012,2025-10-17,Einkauf A,Abgeschlossen
+PO00043,S002,2026-03-12,Einkauf B,Abgeschlossen
+PO00044,S008,2026-07-07,Einkauf A,Abgeschlossen
+PO00045,S010,2026-08-13,Produktion,Abgeschlossen
+PO00046,S002,2026-04-11,Einkauf A,Abgeschlossen
+PO00047,S011,2026-05-26,Einkauf A,Abgeschlossen
+PO00048,S008,2025-04-27,Produktion,Abgeschlossen
+PO00049,S006,2026-03-01,Einkauf B,Abgeschlossen
+PO00050,S007,2026-07-11,Einkauf A,Abgeschlossen
+PO00051,S002,2025-06-08,Einkauf A,Abgeschlossen
+PO00052,S004,2025-10-22,Einkauf B,Abgeschlossen
+PO00053,S001,2025-01-30,Einkauf A,Abgeschlossen
+PO00054,S008,2025-01-10,Einkauf A,Abgeschlossen
+PO00055,S012,2025-10-30,Einkauf A,Abgeschlossen
+PO00056,S010,2025-02-20,Einkauf B,Abgeschlossen
+PO00057,S005,2025-02-10,Einkauf A,Abgeschlossen
+PO00058,S004,2025-06-29,Produktion,Abgeschlossen
+PO00059,S009,2026-02-11,Einkauf A,Abgeschlossen
+PO00060,S010,2025-09-26,Einkauf A,Abgeschlossen
+PO00061,S002,2025-04-29,Produktion,Abgeschlossen
+PO00062,S006,2025-08-30,Produktion,Abgeschlossen
+PO00063,S010,2025-06-01,Produktion,Abgeschlossen
+PO00064,S008,2025-03-07,Einkauf A,Abgeschlossen
+PO00065,S006,2025-03-24,Einkauf B,Abgeschlossen
+PO00066,S009,2026-09-04,Einkauf A,Abgeschlossen
+PO00067,S006,2026-02-28,Einkauf A,Abgeschlossen
+PO00068,S012,2025-04-09,Einkauf B,Abgeschlossen
+PO00069,S010,2025-10-22,Einkauf A,Abgeschlossen
+PO00070,S010,2026-07-29,Einkauf B,Abgeschlossen
+PO00071,S008,2026-03-06,Einkauf A,Abgeschlossen
+PO00072,S003,2025-06-09,Einkauf B,Abgeschlossen
+PO00073,S004,2025-10-07,Einkauf B,Abgeschlossen
+PO00074,S004,2025-02-16,Einkauf A,Abgeschlossen
+PO00075,S007,2026-08-13,Einkauf B,Abgeschlossen
+PO00076,S002,2026-06-21,Einkauf A,Abgeschlossen
+PO00077,S008,2026-05-21,Einkauf B,Abgeschlossen
+PO00078,S010,2025-04-03,Einkauf B,Abgeschlossen
+PO00079,S008,2025-03-05,Produktion,Abgeschlossen
+PO00080,S006,2025-03-09,Produktion,Abgeschlossen
+PO00081,S003,2026-02-06,Einkauf B,Abgeschlossen
+PO00082,S008,2025-12-16,Produktion,Abgeschlossen
+PO00083,S010,2025-05-15,Einkauf A,Abgeschlossen
+PO00084,S011,2026-01-09,Einkauf B,Abgeschlossen
+PO00085,S008,2026-03-28,Einkauf A,Abgeschlossen
+PO00086,S001,2025-12-24,Einkauf A,Abgeschlossen
+PO00087,S012,2025-04-12,Einkauf B,Abgeschlossen
+PO00088,S001,2025-03-23,Einkauf A,Abgeschlossen
+PO00089,S002,2026-04-14,Produktion,Abgeschlossen
+PO00090,S009,2026-06-23,Einkauf B,Abgeschlossen
+PO00091,S006,2025-02-15,Einkauf B,Abgeschlossen
+PO00092,S006,2025-02-12,Einkauf A,Abgeschlossen
+PO00093,S007,2026-03-24,Einkauf B,Abgeschlossen
+PO00094,S002,2025-04-16,Einkauf A,Abgeschlossen
+PO00095,S001,2025-06-13,Produktion,Abgeschlossen
+PO00096,S004,2025-10-13,Produktion,Abgeschlossen
+PO00097,S012,2025-10-20,Einkauf A,Abgeschlossen
+PO00098,S009,2026-07-18,Einkauf A,Abgeschlossen
+PO00099,S009,2026-05-06,Einkauf A,Abgeschlossen
+PO00100,S003,2025-11-08,Produktion,Abgeschlossen
+PO00101,S009,2025-04-06,Einkauf B,Abgeschlossen
+PO00102,S010,2025-12-12,Produktion,Abgeschlossen
+PO00103,S005,2026-02-20,Einkauf A,Abgeschlossen
+PO00104,S006,2025-05-28,Einkauf B,Abgeschlossen
+PO00105,S007,2025-10-25,Einkauf B,Abgeschlossen
+PO00106,S009,2026-02-07,Einkauf A,Abgeschlossen
+PO00107,S002,2026-09-18,Produktion,Abgeschlossen
+PO00108,S009,2026-06-06,Einkauf A,Abgeschlossen
+PO00109,S007,2026-09-27,Produktion,Abgeschlossen
+PO00110,S009,2026-05-05,Einkauf A,Abgeschlossen
+PO00111,S005,2025-09-10,Einkauf B,Abgeschlossen
+PO00112,S007,2026-07-11,Einkauf A,Abgeschlossen
+PO00113,S004,2026-06-28,Einkauf B,Abgeschlossen
+PO00114,S008,2026-05-03,Einkauf B,Abgeschlossen
+PO00115,S004,2026-08-11,Einkauf B,Abgeschlossen
+PO00116,S005,2025-12-10,Einkauf A,Abgeschlossen
+PO00117,S008,2025-05-24,Einkauf A,Abgeschlossen
+PO00118,S010,2026-01-12,Produktion,Abgeschlossen
+PO00119,S002,2026-09-03,Einkauf B,Abgeschlossen
+PO00120,S008,2026-08-21,Produktion,Abgeschlossen
+PO00121,S001,2026-07-09,Produktion,Abgeschlossen
+PO00122,S001,2025-08-17,Produktion,Abgeschlossen
+PO00123,S001,2025-08-11,Produktion,Abgeschlossen
+PO00124,S005,2026-02-28,Einkauf A,Abgeschlossen
+PO00125,S011,2025-12-19,Einkauf B,Abgeschlossen
+PO00126,S001,2026-04-20,Einkauf B,Abgeschlossen
+PO00127,S001,2025-07-15,Einkauf A,Abgeschlossen
+PO00128,S004,2025-08-05,Einkauf B,Abgeschlossen
+PO00129,S005,2025-11-26,Einkauf A,Abgeschlossen
+PO00130,S001,2026-02-28,Einkauf B,Abgeschlossen
+PO00131,S008,2026-05-18,Produktion,Abgeschlossen
+PO00132,S004,2025-01-10,Einkauf B,Abgeschlossen
+PO00133,S012,2026-06-27,Einkauf A,Abgeschlossen
+PO00134,S005,2026-06-24,Einkauf A,Abgeschlossen
+PO00135,S002,2025-02-02,Einkauf A,Abgeschlossen
+PO00136,S001,2026-06-25,Produktion,Abgeschlossen
+PO00137,S002,2026-02-12,Einkauf A,Abgeschlossen
+PO00138,S012,2026-01-29,Produktion,Abgeschlossen
+PO00139,S007,2026-01-20,Produktion,Abgeschlossen
+PO00140,S007,2026-06-09,Produktion,Abgeschlossen
+PO00141,S001,2026-01-30,Einkauf A,Abgeschlossen
+PO00142,S006,2025-03-20,Einkauf A,Abgeschlossen
+PO00143,S006,2026-02-07,Produktion,Abgeschlossen
+PO00144,S008,2026-09-05,Einkauf B,Abgeschlossen
+PO00145,S010,2025-02-15,Einkauf B,Abgeschlossen
+PO00146,S008,2025-01-26,Produktion,Abgeschlossen
+PO00147,S002,2025-11-23,Einkauf A,Abgeschlossen
+PO00148,S009,2025-09-07,Produktion,Abgeschlossen
+PO00149,S008,2025-07-22,Einkauf B,Abgeschlossen
+PO00150,S011,2025-09-26,Einkauf A,Abgeschlossen
+PO00151,S006,2025-05-18,Produktion,Abgeschlossen
+PO00152,S009,2025-06-27,Produktion,Abgeschlossen
+PO00153,S007,2026-05-19,Einkauf B,Abgeschlossen
+PO00154,S009,2026-01-11,Produktion,Abgeschlossen
+PO00155,S012,2026-08-26,Einkauf A,Abgeschlossen
+PO00156,S011,2026-06-11,Produktion,Abgeschlossen
+PO00157,S012,2025-05-30,Einkauf A,Abgeschlossen
+PO00158,S012,2025-04-06,Einkauf A,Abgeschlossen
+PO00159,S001,2025-02-19,Produktion,Abgeschlossen
+PO00160,S007,2025-02-23,Einkauf B,Abgeschlossen
+PO00161,S008,2025-05-16,Produktion,Abgeschlossen
+PO00162,S011,2025-08-07,Einkauf B,Abgeschlossen
+PO00163,S007,2025-12-26,Einkauf A,Abgeschlossen
+PO00164,S004,2025-02-25,Einkauf A,Abgeschlossen
+PO00165,S006,2026-03-07,Einkauf B,Abgeschlossen
+PO00166,S009,2026-07-04,Einkauf B,Abgeschlossen
+PO00167,S009,2025-06-09,Einkauf A,Abgeschlossen
+PO00168,S002,2025-06-29,Produktion,Abgeschlossen
+PO00169,S010,2026-05-27,Produktion,Abgeschlossen
+PO00170,S003,2026-01-28,Produktion,Abgeschlossen
+PO00171,S006,2025-11-15,Produktion,Abgeschlossen
+PO00172,S004,2026-07-14,Produktion,Abgeschlossen
+PO00173,S006,2025-01-10,Produktion,Abgeschlossen
+PO00174,S002,2026-02-08,Einkauf B,Abgeschlossen
+PO00175,S004,2025-03-18,Produktion,Abgeschlossen
+PO00176,S001,2026-09-10,Produktion,Abgeschlossen
+PO00177,S003,2025-08-16,Produktion,Abgeschlossen
+PO00178,S003,2025-02-21,Einkauf B,Abgeschlossen
+PO00179,S010,2026-09-21,Einkauf B,Abgeschlossen
+PO00180,S008,2026-01-03,Einkauf B,Abgeschlossen
+PO00181,S012,2026-07-01,Produktion,Abgeschlossen
+PO00182,S002,2025-02-08,Produktion,Abgeschlossen
+PO00183,S001,2025-11-28,Produktion,Abgeschlossen
+PO00184,S010,2026-02-10,Produktion,Abgeschlossen
+PO00185,S004,2026-01-01,Einkauf B,Abgeschlossen
+PO00186,S004,2026-09-19,Einkauf B,Abgeschlossen
+PO00187,S008,2025-12-10,Produktion,Abgeschlossen
+PO00188,S006,2026-01-23,Einkauf B,Abgeschlossen
+PO00189,S012,2025-06-14,Produktion,Abgeschlossen
+PO00190,S006,2025-04-14,Produktion,Abgeschlossen
+PO00191,S011,2026-05-16,Einkauf A,Abgeschlossen
+PO00192,S008,2025-09-27,Einkauf A,Abgeschlossen
+PO00193,S009,2025-08-21,Produktion,Abgeschlossen
+PO00194,S003,2026-09-28,Produktion,Abgeschlossen
+PO00195,S009,2025-10-10,Einkauf A,Abgeschlossen
+PO00196,S012,2025-12-06,Produktion,Abgeschlossen
+PO00197,S005,2025-11-15,Einkauf A,Abgeschlossen
+PO00198,S003,2026-06-12,Produktion,Abgeschlossen
+PO00199,S001,2026-04-13,Einkauf A,Abgeschlossen
+PO00200,S005,2025-04-03,Produktion,Abgeschlossen
+PO00201,S010,2025-06-27,Produktion,Abgeschlossen
+PO00202,S001,2025-04-15,Einkauf B,Abgeschlossen
+PO00203,S007,2026-03-05,Einkauf A,Abgeschlossen
+PO00204,S012,2025-09-22,Einkauf B,Abgeschlossen
+PO00205,S002,2026-09-28,Einkauf A,Abgeschlossen
+PO00206,S005,2026-04-08,Produktion,Abgeschlossen
+PO00207,S004,2025-09-12,Einkauf B,Abgeschlossen
+PO00208,S001,2026-02-18,Produktion,Abgeschlossen
+PO00209,S001,2026-09-01,Einkauf B,Abgeschlossen
+PO00210,S008,2025-09-16,Einkauf B,Abgeschlossen
+PO00211,S012,2026-09-13,Produktion,Abgeschlossen
+PO00212,S001,2025-06-14,Einkauf B,Abgeschlossen
+PO00213,S012,2025-03-18,Einkauf B,Abgeschlossen
+PO00214,S001,2026-04-21,Produktion,Abgeschlossen
+PO00215,S007,2025-04-27,Einkauf A,Abgeschlossen
+PO00216,S001,2025-11-18,Einkauf B,Abgeschlossen
+PO00217,S011,2025-01-12,Produktion,Abgeschlossen
+PO00218,S004,2026-02-17,Produktion,Abgeschlossen
+PO00219,S001,2026-07-17,Produktion,Abgeschlossen
+PO00220,S001,2025-08-16,Einkauf A,Abgeschlossen
+PO00221,S004,2026-02-07,Einkauf A,Abgeschlossen
+PO00222,S009,2025-02-19,Einkauf A,Abgeschlossen
+PO00223,S012,2025-11-18,Einkauf B,Abgeschlossen
+PO00224,S009,2025-01-14,Produktion,Abgeschlossen
+PO00225,S011,2025-10-21,Einkauf A,Abgeschlossen
+PO00226,S002,2026-04-09,Einkauf B,Abgeschlossen
+PO00227,S004,2026-03-30,Einkauf B,Abgeschlossen
+PO00228,S005,2026-07-24,Produktion,Abgeschlossen
+PO00229,S001,2026-09-04,Einkauf B,Abgeschlossen
+PO00230,S006,2025-04-05,Produktion,Abgeschlossen
+PO00231,S007,2025-11-25,Produktion,Abgeschlossen
+PO00232,S002,2026-06-11,Produktion,Abgeschlossen
+PO00233,S004,2025-04-17,Einkauf B,Abgeschlossen
+PO00234,S012,2025-03-06,Einkauf B,Abgeschlossen
+PO00235,S002,2026-09-14,Einkauf A,Abgeschlossen
+PO00236,S001,2025-05-07,Produktion,Abgeschlossen
+PO00237,S001,2026-08-04,Einkauf B,Abgeschlossen
+PO00238,S006,2025-07-18,Einkauf A,Abgeschlossen
+PO00239,S005,2026-03-23,Einkauf A,Abgeschlossen
+PO00240,S003,2025-04-22,Einkauf B,Abgeschlossen
+PO00241,S007,2026-08-16,Einkauf B,Abgeschlossen
+PO00242,S009,2026-04-21,Einkauf B,Abgeschlossen
+PO00243,S011,2026-09-21,Produktion,Abgeschlossen
+PO00244,S007,2026-01-05,Einkauf A,Abgeschlossen
+PO00245,S001,2026-09-11,Einkauf B,Abgeschlossen
+PO00246,S003,2026-08-28,Einkauf B,Abgeschlossen
+PO00247,S008,2026-09-14,Einkauf A,Abgeschlossen
+PO00248,S005,2026-06-08,Produktion,Abgeschlossen
+PO00249,S002,2025-05-01,Einkauf A,Abgeschlossen
+PO00250,S005,2025-03-27,Einkauf B,Abgeschlossen
+PO00251,S009,2025-09-25,Einkauf A,Abgeschlossen
+PO00252,S010,2025-11-11,Einkauf A,Abgeschlossen
+PO00253,S006,2025-08-16,Produktion,Abgeschlossen
+PO00254,S009,2026-09-06,Einkauf B,Abgeschlossen
+PO00255,S004,2025-10-11,Einkauf B,Abgeschlossen
+PO00256,S011,2026-04-15,Einkauf A,Abgeschlossen
+PO00257,S007,2025-04-06,Einkauf B,Abgeschlossen
+PO00258,S006,2026-09-26,Produktion,Abgeschlossen
+PO00259,S005,2026-06-08,Einkauf A,Abgeschlossen
+PO00260,S008,2026-06-15,Einkauf A,Abgeschlossen
+PO00261,S006,2026-01-17,Einkauf A,Abgeschlossen
+PO00262,S008,2025-06-03,Produktion,Abgeschlossen
+PO00263,S005,2026-05-14,Einkauf A,Abgeschlossen
+PO00264,S005,2026-07-25,Einkauf A,Abgeschlossen
+PO00265,S003,2026-07-06,Einkauf A,Abgeschlossen
+PO00266,S002,2026-02-19,Produktion,Abgeschlossen
+PO00267,S005,2026-02-09,Einkauf A,Abgeschlossen
+PO00268,S007,2025-01-27,Einkauf B,Abgeschlossen
+PO00269,S005,2026-07-08,Einkauf B,Abgeschlossen
+PO00270,S008,2025-04-02,Einkauf A,Abgeschlossen
+PO00271,S008,2026-05-19,Einkauf A,Abgeschlossen
+PO00272,S007,2026-07-29,Einkauf A,Abgeschlossen
+PO00273,S007,2025-10-03,Produktion,Abgeschlossen
+PO00274,S001,2025-06-04,Einkauf A,Abgeschlossen
+PO00275,S009,2025-03-15,Einkauf A,Abgeschlossen
+PO00276,S008,2026-01-30,Produktion,Abgeschlossen
+PO00277,S001,2026-01-05,Einkauf B,Abgeschlossen
+PO00278,S003,2026-09-03,Einkauf A,Abgeschlossen
+PO00279,S011,2026-07-26,Einkauf A,Abgeschlossen
+PO00280,S009,2026-09-06,Produktion,Abgeschlossen
+PO00281,S011,2025-01-01,Einkauf B,Abgeschlossen
+PO00282,S003,2026-07-19,Einkauf B,Abgeschlossen
+PO00283,S011,2026-02-02,Einkauf A,Abgeschlossen
+PO00284,S009,2026-01-05,Einkauf B,Abgeschlossen
+PO00285,S012,2026-04-15,Einkauf B,Abgeschlossen
+PO00286,S006,2025-11-29,Einkauf A,Abgeschlossen
+PO00287,S001,2025-11-06,Einkauf A,Abgeschlossen
+PO00288,S003,2026-05-10,Einkauf A,Abgeschlossen
+PO00289,S001,2026-09-09,Einkauf B,Abgeschlossen
+PO00290,S003,2025-06-01,Einkauf A,Abgeschlossen
+PO00291,S003,2025-05-14,Einkauf A,Abgeschlossen
+PO00292,S002,2026-08-13,Produktion,Abgeschlossen
+PO00293,S002,2025-03-29,Einkauf B,Abgeschlossen
+PO00294,S006,2025-01-24,Produktion,Abgeschlossen
+PO00295,S005,2026-09-25,Produktion,Abgeschlossen
+PO00296,S008,2025-11-20,Einkauf B,Abgeschlossen
+PO00297,S001,2025-06-10,Einkauf A,Abgeschlossen
+PO00298,S011,2026-09-20,Einkauf B,Abgeschlossen
+PO00299,S003,2025-07-27,Einkauf A,Abgeschlossen
+PO00300,S005,2026-02-26,Einkauf A,Abgeschlossen
+PO00301,S008,2026-09-12,Einkauf B,Abgeschlossen
+PO00302,S008,2025-11-29,Produktion,Abgeschlossen
+PO00303,S004,2025-02-13,Einkauf B,Abgeschlossen
+PO00304,S001,2026-09-20,Einkauf B,Abgeschlossen
+PO00305,S008,2025-07-26,Produktion,Abgeschlossen
+PO00306,S007,2026-07-18,Produktion,Abgeschlossen
+PO00307,S008,2026-04-15,Einkauf A,Abgeschlossen
+PO00308,S005,2026-07-15,Einkauf B,Abgeschlossen
+PO00309,S010,2025-10-19,Einkauf B,Abgeschlossen
+PO00310,S006,2025-10-09,Einkauf B,Abgeschlossen
+PO00311,S009,2025-09-23,Einkauf B,Abgeschlossen
+PO00312,S011,2026-07-28,Produktion,Abgeschlossen
+PO00313,S001,2025-11-28,Produktion,Abgeschlossen
+PO00314,S008,2025-12-10,Einkauf A,Abgeschlossen
+PO00315,S008,2025-03-30,Produktion,Abgeschlossen
+PO00316,S003,2026-05-28,Produktion,Abgeschlossen
+PO00317,S012,2026-02-01,Einkauf B,Abgeschlossen
+PO00318,S002,2025-02-17,Einkauf B,Abgeschlossen
+PO00319,S006,2026-07-17,Einkauf A,Abgeschlossen
+PO00320,S008,2026-07-08,Produktion,Abgeschlossen
+PO00321,S003,2026-02-06,Einkauf B,Abgeschlossen
+PO00322,S010,2026-04-22,Produktion,Abgeschlossen
+PO00323,S010,2025-05-28,Einkauf A,Abgeschlossen
+PO00324,S010,2026-02-15,Einkauf A,Abgeschlossen
+PO00325,S012,2025-03-21,Einkauf B,Abgeschlossen
+PO00326,S007,2026-09-03,Einkauf A,Abgeschlossen
+PO00327,S010,2026-09-23,Einkauf A,Abgeschlossen
+PO00328,S002,2025-12-19,Einkauf B,Abgeschlossen
+PO00329,S002,2026-01-03,Einkauf A,Abgeschlossen
+PO00330,S011,2026-05-14,Einkauf A,Abgeschlossen
+PO00331,S010,2025-02-08,Einkauf A,Abgeschlossen
+PO00332,S005,2026-08-17,Einkauf B,Abgeschlossen
+PO00333,S012,2026-08-11,Einkauf A,Abgeschlossen
+PO00334,S001,2026-08-10,Einkauf B,Abgeschlossen
+PO00335,S009,2025-07-05,Produktion,Abgeschlossen
+PO00336,S004,2025-06-21,Einkauf B,Abgeschlossen
+PO00337,S008,2025-10-23,Einkauf A,Abgeschlossen
+PO00338,S009,2025-07-19,Einkauf A,Abgeschlossen
+PO00339,S011,2026-09-01,Produktion,Abgeschlossen
+PO00340,S001,2025-10-11,Einkauf A,Abgeschlossen
+PO00341,S008,2025-04-19,Einkauf B,Abgeschlossen
+PO00342,S005,2026-02-04,Produktion,Abgeschlossen
+PO00343,S011,2025-12-08,Einkauf A,Abgeschlossen
+PO00344,S002,2026-02-04,Einkauf B,Abgeschlossen
+PO00345,S001,2026-04-06,Produktion,Abgeschlossen
+PO00346,S011,2026-05-16,Produktion,Abgeschlossen
+PO00347,S004,2026-09-23,Produktion,Abgeschlossen
+PO00348,S012,2025-06-22,Einkauf A,Abgeschlossen
+PO00349,S012,2026-05-03,Produktion,Abgeschlossen
+PO00350,S006,2025-11-05,Einkauf A,Abgeschlossen
+PO00351,S009,2026-07-07,Produktion,Abgeschlossen
+PO00352,S005,2026-01-08,Produktion,Abgeschlossen
+PO00353,S010,2026-08-30,Einkauf A,Abgeschlossen
+PO00354,S008,2026-09-17,Produktion,Abgeschlossen
+PO00355,S004,2025-12-18,Einkauf A,Abgeschlossen
+PO00356,S004,2025-09-10,Einkauf A,Abgeschlossen
+PO00357,S008,2025-04-11,Einkauf A,Abgeschlossen
+PO00358,S001,2026-08-21,Einkauf A,Abgeschlossen
+PO00359,S001,2026-06-28,Einkauf A,Abgeschlossen
+PO00360,S001,2026-01-08,Produktion,Abgeschlossen
+PO00361,S012,2026-08-18,Produktion,Abgeschlossen
+PO00362,S011,2026-01-12,Einkauf B,Abgeschlossen
+PO00363,S011,2026-03-03,Einkauf B,Abgeschlossen
+PO00364,S003,2025-11-10,Einkauf A,Abgeschlossen
+PO00365,S003,2025-06-07,Produktion,Abgeschlossen
+PO00366,S012,2026-07-30,Produktion,Abgeschlossen
+PO00367,S006,2026-06-04,Einkauf B,Abgeschlossen
+PO00368,S006,2026-04-02,Produktion,Abgeschlossen
+PO00369,S006,2026-05-18,Einkauf B,Abgeschlossen
+PO00370,S004,2025-03-31,Einkauf B,Abgeschlossen
+PO00371,S002,2026-01-20,Produktion,Abgeschlossen
+PO00372,S010,2025-11-06,Einkauf A,Abgeschlossen
+PO00373,S001,2025-09-08,Produktion,Abgeschlossen
+PO00374,S012,2026-04-18,Produktion,Abgeschlossen
+PO00375,S005,2025-11-05,Einkauf B,Abgeschlossen
+PO00376,S007,2025-04-27,Einkauf A,Abgeschlossen
+PO00377,S004,2025-02-13,Produktion,Abgeschlossen
+PO00378,S002,2025-04-09,Einkauf B,Abgeschlossen
+PO00379,S010,2025-04-12,Produktion,Abgeschlossen
+PO00380,S003,2025-04-20,Einkauf A,Abgeschlossen
+PO00381,S009,2025-08-20,Einkauf A,Abgeschlossen
+PO00382,S011,2026-06-20,Einkauf B,Abgeschlossen
+PO00383,S002,2025-06-22,Einkauf A,Abgeschlossen
+PO00384,S001,2025-05-18,Produktion,Abgeschlossen
+PO00385,S001,2026-07-14,Produktion,Abgeschlossen
+PO00386,S010,2026-05-22,Einkauf A,Abgeschlossen
+PO00387,S006,2025-12-20,Einkauf A,Abgeschlossen
+PO00388,S010,2026-03-09,Einkauf B,Abgeschlossen
+PO00389,S010,2025-11-01,Einkauf A,Abgeschlossen
+PO00390,S007,2025-07-24,Einkauf A,Abgeschlossen
+PO00391,S005,2026-04-24,Einkauf B,Abgeschlossen
+PO00392,S007,2026-03-22,Einkauf A,Abgeschlossen
+PO00393,S004,2025-02-07,Produktion,Abgeschlossen
+PO00394,S005,2026-09-09,Produktion,Abgeschlossen
+PO00395,S007,2025-08-30,Produktion,Abgeschlossen
+PO00396,S008,2025-02-27,Einkauf B,Abgeschlossen
+PO00397,S001,2026-09-13,Einkauf B,Abgeschlossen
+PO00398,S005,2025-08-30,Produktion,Abgeschlossen
+PO00399,S002,2026-06-03,Einkauf A,Abgeschlossen
+PO00400,S003,2025-04-24,Produktion,Abgeschlossen
+PO00401,S004,2025-10-16,Produktion,Abgeschlossen
+PO00402,S005,2025-07-23,Einkauf B,Abgeschlossen
+PO00403,S005,2025-09-30,Einkauf B,Abgeschlossen
+PO00404,S006,2025-09-12,Einkauf B,Abgeschlossen
+PO00405,S010,2025-12-29,Einkauf B,Abgeschlossen
+PO00406,S005,2026-03-17,Einkauf A,Abgeschlossen
+PO00407,S003,2025-09-24,Einkauf B,Abgeschlossen
+PO00408,S005,2026-06-05,Einkauf B,Abgeschlossen
+PO00409,S008,2026-05-07,Einkauf B,Abgeschlossen
+PO00410,S002,2026-02-13,Produktion,Abgeschlossen
+PO00411,S007,2025-04-03,Einkauf A,Abgeschlossen
+PO00412,S008,2025-10-25,Einkauf A,Abgeschlossen
+PO00413,S001,2026-08-06,Einkauf B,Abgeschlossen
+PO00414,S005,2026-08-06,Einkauf A,Abgeschlossen
+PO00415,S011,2026-04-11,Einkauf A,Abgeschlossen
+PO00416,S012,2026-09-09,Einkauf A,Abgeschlossen
+PO00417,S011,2026-05-08,Produktion,Abgeschlossen
+PO00418,S007,2026-08-07,Produktion,Abgeschlossen
+PO00419,S011,2026-09-19,Einkauf A,Abgeschlossen
+PO00420,S003,2025-01-22,Einkauf A,Abgeschlossen
+PO00421,S010,2025-06-15,Produktion,Abgeschlossen
+PO00422,S003,2025-06-12,Einkauf B,Abgeschlossen
+PO00423,S005,2026-05-14,Einkauf A,Abgeschlossen
+PO00424,S009,2025-04-15,Produktion,Abgeschlossen
+PO00425,S007,2026-03-26,Produktion,Abgeschlossen
+PO00426,S007,2026-03-16,Einkauf A,Abgeschlossen
+PO00427,S005,2026-06-17,Einkauf A,Abgeschlossen
+PO00428,S010,2026-07-12,Einkauf B,Abgeschlossen
+PO00429,S009,2025-01-29,Einkauf B,Abgeschlossen
+PO00430,S006,2026-04-10,Produktion,Abgeschlossen
+PO00431,S003,2025-04-11,Einkauf B,Abgeschlossen
+PO00432,S009,2026-07-27,Einkauf A,Abgeschlossen
+PO00433,S009,2025-06-10,Einkauf A,Abgeschlossen
+PO00434,S002,2025-01-03,Einkauf B,Abgeschlossen
+PO00435,S003,2026-04-05,Einkauf B,Abgeschlossen
+PO00436,S010,2025-01-26,Einkauf B,Abgeschlossen
+PO00437,S005,2025-01-20,Produktion,Abgeschlossen
+PO00438,S009,2025-01-25,Einkauf A,Abgeschlossen
+PO00439,S010,2025-03-02,Einkauf A,Abgeschlossen
+PO00440,S001,2025-05-04,Produktion,Abgeschlossen
+PO00441,S011,2026-02-22,Produktion,Abgeschlossen
+PO00442,S010,2026-04-21,Einkauf A,Abgeschlossen
+PO00443,S007,2025-04-02,Einkauf B,Abgeschlossen
+PO00444,S011,2025-11-22,Einkauf A,Abgeschlossen
+PO00445,S009,2026-02-28,Einkauf B,Abgeschlossen
+PO00446,S001,2026-04-01,Produktion,Abgeschlossen
+PO00447,S005,2025-04-24,Einkauf B,Abgeschlossen
+PO00448,S012,2026-06-20,Einkauf A,Abgeschlossen
+PO00449,S001,2026-04-10,Einkauf A,Abgeschlossen
+PO00450,S001,2026-08-09,Einkauf B,Abgeschlossen
+PO00451,S005,2025-12-09,Produktion,Abgeschlossen
+PO00452,S010,2025-03-16,Einkauf B,Abgeschlossen
+PO00453,S001,2026-03-29,Einkauf A,Abgeschlossen
+PO00454,S011,2026-09-06,Einkauf B,Abgeschlossen
+PO00455,S008,2025-01-27,Einkauf B,Abgeschlossen
+PO00456,S008,2026-03-08,Einkauf B,Abgeschlossen
+PO00457,S001,2026-01-13,Einkauf B,Abgeschlossen
+PO00458,S012,2026-05-03,Einkauf B,Abgeschlossen
+PO00459,S006,2025-01-07,Produktion,Abgeschlossen
+PO00460,S001,2026-01-04,Produktion,Abgeschlossen
+PO00461,S004,2026-07-22,Produktion,Abgeschlossen
+PO00462,S006,2025-04-24,Produktion,Abgeschlossen
+PO00463,S007,2026-06-30,Einkauf B,Abgeschlossen
+PO00464,S003,2025-10-14,Einkauf B,Abgeschlossen
+PO00465,S011,2026-08-21,Produktion,Abgeschlossen
+PO00466,S005,2025-03-28,Einkauf A,Abgeschlossen
+PO00467,S008,2025-07-03,Produktion,Abgeschlossen
+PO00468,S005,2025-12-04,Einkauf A,Abgeschlossen
+PO00469,S007,2025-06-02,Produktion,Abgeschlossen
+PO00470,S004,2026-03-04,Einkauf A,Abgeschlossen
+PO00471,S012,2026-02-18,Einkauf B,Abgeschlossen
+PO00472,S007,2025-07-29,Produktion,Abgeschlossen
+PO00473,S008,2026-09-10,Produktion,Abgeschlossen
+PO00474,S001,2026-04-11,Einkauf A,Abgeschlossen
+PO00475,S003,2026-05-02,Einkauf B,Abgeschlossen
+PO00476,S010,2025-12-03,Einkauf A,Abgeschlossen
+PO00477,S012,2026-09-25,Einkauf A,Abgeschlossen
+PO00478,S008,2025-08-11,Einkauf A,Abgeschlossen
+PO00479,S003,2025-10-13,Produktion,Abgeschlossen
+PO00480,S011,2026-06-20,Einkauf B,Abgeschlossen
+PO00481,S012,2025-06-21,Produktion,Abgeschlossen
+PO00482,S009,2025-08-01,Einkauf A,Abgeschlossen
+PO00483,S003,2026-08-06,Einkauf A,Abgeschlossen
+PO00484,S002,2026-09-27,Produktion,Abgeschlossen
+PO00485,S012,2025-09-01,Einkauf B,Abgeschlossen
+PO00486,S003,2025-11-26,Einkauf A,Abgeschlossen
+PO00487,S010,2025-06-30,Produktion,Abgeschlossen
+PO00488,S012,2026-09-17,Einkauf A,Abgeschlossen
+PO00489,S001,2025-07-14,Produktion,Abgeschlossen
+PO00490,S009,2025-12-23,Einkauf B,Abgeschlossen
+PO00491,S005,2025-06-01,Einkauf B,Abgeschlossen
+PO00492,S005,2026-03-14,Einkauf B,Abgeschlossen
+PO00493,S005,2025-05-27,Einkauf B,Abgeschlossen
+PO00494,S003,2025-06-24,Einkauf A,Abgeschlossen
+PO00495,S003,2025-08-06,Produktion,Abgeschlossen
+PO00496,S011,2025-04-22,Produktion,Abgeschlossen
+PO00497,S008,2026-05-05,Einkauf B,Abgeschlossen
+PO00498,S006,2025-12-18,Produktion,Abgeschlossen
+PO00499,S012,2025-02-16,Einkauf A,Abgeschlossen
+PO00500,S001,2026-06-01,Produktion,Abgeschlossen
+PO00501,S002,2025-04-02,Einkauf A,Abgeschlossen
+PO00502,S004,2026-03-24,Produktion,Abgeschlossen
+PO00503,S012,2026-08-14,Produktion,Abgeschlossen
+PO00504,S002,2025-08-16,Einkauf A,Abgeschlossen
+PO00505,S011,2026-05-27,Einkauf A,Abgeschlossen
+PO00506,S005,2025-05-07,Einkauf B,Abgeschlossen
+PO00507,S012,2026-05-15,Einkauf A,Abgeschlossen
+PO00508,S012,2025-07-19,Einkauf B,Abgeschlossen
+PO00509,S012,2025-07-20,Einkauf B,Abgeschlossen
+PO00510,S001,2025-06-22,Produktion,Abgeschlossen
+PO00511,S008,2026-02-11,Einkauf A,Abgeschlossen
+PO00512,S011,2026-05-11,Einkauf B,Abgeschlossen
+PO00513,S009,2025-03-07,Einkauf B,Abgeschlossen
+PO00514,S011,2025-07-31,Produktion,Abgeschlossen
+PO00515,S003,2026-07-12,Einkauf A,Abgeschlossen
+PO00516,S003,2025-08-09,Einkauf B,Abgeschlossen
+PO00517,S002,2026-04-13,Einkauf A,Abgeschlossen
+PO00518,S007,2026-03-21,Produktion,Abgeschlossen
+PO00519,S012,2026-06-24,Einkauf A,Abgeschlossen
+PO00520,S009,2026-06-29,Einkauf B,Abgeschlossen

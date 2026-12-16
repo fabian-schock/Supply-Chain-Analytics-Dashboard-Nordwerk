@@ -1,0 +1,13 @@
+﻿supplier_id,supplier_name,country,category,standard_lead_time_days,payment_terms_days
+S001,AlpenMetall GmbH,Deutschland,Metall,8,30
+S002,RheinChem AG,Deutschland,Chemie,12,30
+S003,Baltic Plastics,Polen,Kunststoff,16,45
+S004,Bohemia Precision,Tschechien,Metall,10,30
+S005,Iberia Industrial,Spanien,Elektronik,18,60
+S006,Nordic Bearings,Schweden,Mechanik,7,30
+S007,Saxonia Elektronik,Deutschland,Elektronik,9,30
+S008,Danube Fasteners,Ungarn,Metall,11,45
+S009,Benelux Polymers,Niederlande,Kunststoff,14,30
+S010,Lombardia Components,Italien,Mechanik,13,60
+S011,Westfalen Steel,Deutschland,Metall,6,30
+S012,Carpathia Materials,Rumänien,Chemie,17,45
